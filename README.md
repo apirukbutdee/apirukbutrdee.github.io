@@ -1,4 +1,4 @@
-# apiruk-butrdee(profile)
+[apiruk-butrdee](profile.md)
 
 # Risk Avoidance
 
